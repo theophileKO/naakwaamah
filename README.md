@@ -50,7 +50,7 @@ The practice owns every account. Claude does not type keys or passwords; the own
    - `SEGMENT_DEVOTIONAL` the segment id
    - `SITE_URL` `https://www.naakwaamah.com`
 4. **Test on the pages.dev address:** send a call request with a real address; sign up for the devotional and click the confirm link. Check Resend's Emails log if nothing arrives (iCloud often files these in junk).
-5. **Domain switch:** add `www.naakwaamah.com` and `naakwaamah.com` as custom domains in Pages, then move DNS. Keep Zoho Mail's MX records exactly as they are. Do this only after every launch blocker below is closed.
+5. **Domain switch:** set the Pages variable `LAUNCHED` to `true` (this sends naakwaamah.pages.dev to the real domain), then add `www.naakwaamah.com` and `naakwaamah.com` as custom domains in Pages, then move DNS. Keep Zoho Mail's MX records exactly as they are. Do this only after every launch blocker below is closed.
 6. **Analytics:** turn on Cloudflare Web Analytics (no cookies), as the privacy policy says.
 
 ## Launch blockers
