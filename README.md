@@ -41,7 +41,7 @@ npm run check:copy   # dash check and list of [placeholders], after a build
 The practice owns every account. Claude does not type keys or passwords; the owner pastes them.
 
 1. **Cloudflare Pages:** Workers & Pages > Create > Pages > Connect to Git > this repo. Build command `npm run build`, output `dist`. Project name `naakwaamah`.
-2. **Resend:** add the sending domain (suggest `mail.naakwaamah.com`) and add its DNS records. Create one API key with full access. Create a segment called "Devotional".
+2. **Resend:** sending domain `mail.naakwaamah.com` (Ireland region) is added and its DNS records are in Hostinger as of 2026-12-19; wait for it to show Verified. Create one API key with full access. Create a segment called "Devotional".
 3. **Pages variables** (Settings > Variables and secrets, Production):
    - `RESEND_API_KEY` (secret)
    - `SIGNING_SECRET` (secret, any long random string)
@@ -50,7 +50,7 @@ The practice owns every account. Claude does not type keys or passwords; the own
    - `SEGMENT_DEVOTIONAL` the segment id
    - `SITE_URL` `https://www.naakwaamah.com`
 4. **Test on the pages.dev address:** send a call request with a real address; sign up for the devotional and click the confirm link. Check Resend's Emails log if nothing arrives (iCloud often files these in junk).
-5. **Domain switch:** set the Pages variable `LAUNCHED` to `true` (this sends naakwaamah.pages.dev to the real domain), then add `www.naakwaamah.com` and `naakwaamah.com` as custom domains in Pages, then move DNS. Keep Zoho Mail's MX records exactly as they are. Do this only after every launch blocker below is closed.
+5. **Domain switch:** set the Pages variable `LAUNCHED` to `true` (this sends naakwaamah.pages.dev to the real domain), then add `www.naakwaamah.com` and `naakwaamah.com` as custom domains in Pages, then move DNS. Her email (info@naakwaamah.com) runs on Hostinger Mail: keep the MX, SPF and hostingermail DKIM records exactly as they are, and keep the Hostinger email plan when the website hosting is cancelled. Do this only after every launch blocker below is closed.
 6. **Analytics:** turn on Cloudflare Web Analytics (no cookies), as the privacy policy says.
 
 ## Launch blockers

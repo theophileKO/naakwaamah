@@ -4,7 +4,7 @@ title: Privacy policy
 description: How Baobab Psychological Services, the practice of Dr Naa Kwaamah Vanderpuye, handles personal information under UK GDPR.
 ---
 
-<!-- DRAFT FOR DR VANDERPUYE TO APPROVE. Changed from the old policy: the website host is now Cloudflare, Resend is added for form and devotional emails, the Calendly website-calendar cookie paragraph is removed because the new site books by form, and the template errors listed in the copy deck are fixed. -->
+<!-- DRAFT FOR DR VANDERPUYE TO APPROVE. Changed from the old policy: the website host is now Cloudflare, Resend is added for form and devotional emails, email hosting is corrected to Hostinger (the old policy said Zoho Mail, but the domain's mail records point to Hostinger), the Calendly website-calendar cookie paragraph is removed because the new site books by form, and the template errors listed in the copy deck are fixed. -->
 
 This policy explains how Baobab Psychological Services, the practice behind www.naakwaamah.com, handles personal information, whether you are visiting this website, making an enquiry, or using the services offered. It is written to meet the requirements of the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
 
@@ -44,7 +44,7 @@ Your details are only shared with organisations directly involved in providing a
 - **Resend:** sends the emails from the website's call request form and the devotional email list (a US service).
 - **Calendly:** online booking of appointments (a US service).
 - **Google Meet:** [what Google Meet is used for, to confirm].
-- **Zoho Mail:** email hosting for info@naakwaamah.com, on servers in the European Union.
+- **Hostinger:** email hosting for info@naakwaamah.com. [Server location to confirm.]
 - **Banks:** payment is by bank transfer, so the bank processes payer names and payment references. Invoices carry a discreet payment reference.
 - **HMRC and accounting support:** statistical and financial information required for tax purposes.
 - **Clinical supervisors and peer supervision:** cases may be discussed to support safe, high-quality care, anonymised or with the minimum identifiable information necessary.
