@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, AVAILABILITY } from '../data/site';
+---
+<Base title="Book a free 15-minute call" description="Request a free 15-minute video call with Dr Naa Kwaamah Vanderpuye, Clinical Psychologist. Available Friday to Sunday.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Book a free 15-minute call</h1>
+      <p class="lead" style="margin-top:12px">If you're thinking about therapy, a brief message is all you need to get started. You can use the form or email me at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <div id="sent" class="notice" hidden style="margin-bottom:20px;background:var(--green);color:#FFFFFF">Thank you. Your request is in, and you'll get a reply within {SITE.replyTime}. A copy is on its way to your inbox.</div>
+        <div id="failed" class="notice" hidden style="margin-bottom:20px">The request did not go through. Please try again, or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</div>
+        <form method="post" action="/api/intro-call" class="card" style="padding:32px">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" required autocomplete="name" maxlength="120" /></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" maxlength="320" /></div>
+          <div class="field"><label for="country">Where you live</label>
+            <select id="country" name="country"><option>United Kingdom</option><option>Ghana</option><option>Elsewhere</option></select></div>
+          <div class="field"><label for="times">Best times for a call</label><input id="times" name="times" maxlength="200" placeholder="For example, Saturday mornings" /></div>
+          <p class="notice">Please don't include details about your health here. We talk about that on the call.</p>
+          <div class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off" /></label></div>
+          <button type="submit" class="btn btn--gold" style="width:100%">Send request</button>
+        </form>
+      </div>
+      <div>
+        <h2 style="font-size:1.5rem;margin-bottom:12px">Availability</h2>
+        <ul style="padding-left:1.1em">{AVAILABILITY.map((a) => <li>{a}</li>)}</ul>
+        <p class="muted">[Time zone for these hours, to confirm.] If you're struggling to find a time, please email and we can look at some other options.</p>
+        <p class="small muted">Your details are used only to arrange the call. See the <a href="/privacy-policy/">privacy policy</a>.</p>
+      </div>
+    </div>
+  </section>
+  <script is:inline>
+    const s = new URLSearchParams(location.search).get('state');
+    if (s === 'sent') document.getElementById('sent').hidden = false;
+    else if (s) document.getElementById('failed').hidden = false;
+  </script>
+</Base>

@@ -1,0 +1,16 @@
+---
+// Daily devotional signup. Posts to functions/api/subscribe.js (double opt-in through Resend).
+interface Props { source: string; dark?: boolean; label?: string }
+const { source, dark = false, label = 'Get the daily devotional by email' } = Astro.props;
+const id = `email-${source}`;
+---
+<form method="post" action="/api/subscribe" class="signup" style="display:flex;flex-direction:column;gap:8px;max-width:420px">
+  <label for={id} style={dark ? 'color:#FFFFFF' : ''}>{label}</label>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <input id={id} name="email" type="email" required autocomplete="email" placeholder="you@example.com" style="flex:1 1 200px;border:0" />
+    <button type="submit" class="btn btn--gold">Sign up</button>
+  </div>
+  <input type="hidden" name="source" value={source} />
+  <div class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off" /></label></div>
+  <span class="small" style={dark ? 'color:#F2E7D3' : ''}>One short email each morning. Unsubscribe any time.</span>
+</form>

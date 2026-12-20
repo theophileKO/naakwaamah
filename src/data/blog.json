@@ -1,0 +1,16 @@
+{
+  "note": "Index copied from the old site on 2026-12-19. Post bodies still live on the old site; move each into src/content before the domain switches. Dates are left out because the old site printed them in two orders.",
+  "posts": [
+    { "title": "Finding Your Way Back: Healing from Trauma with Self-Compassion", "category": "Trauma Recovery", "author": "Naa Kwaamah Vanderpuye", "old": "/finding-your-way-back-healing-from-trauma-with-self-compassion" },
+    { "title": "Joy and Depression Aren’t Mutually Exclusive", "category": "A Christian Perspective on Mental Health", "author": "Naa Kwaamah Vanderpuye", "old": "/joy-and-depression-arent-mutually-exclusive" },
+    { "title": "Just Like Them", "category": "Mental Health", "author": "Irene A. Boafo", "old": "/just-like-them" },
+    { "title": "Guaranteed", "category": "Faith and Mental Health", "author": "Elaine Akoto", "old": "/guaranteed" },
+    { "title": "My Musings on Marriage: Revelations from God", "category": "Marriage and Relationships", "author": "Rebecca Adu-Boahene", "old": "/my-musings-on-marriage-revelations-from-god" },
+    { "title": "Life Is A Style (Part 2: You choose what to think about and act accordingly)", "category": "Children and Young People", "author": "Esther Blankson", "old": "/life-is-a-style-part-2-you-choose-what-to-think-about-and-act-accordingly" },
+    { "title": "Psychotherapy: God’s healing tool", "category": "Faith, Mental Health, Psychotherapy", "author": "Cecil Oduro-Nyarko", "old": "/psychotherapy-gods-healing-tool" },
+    { "title": "Splagchnizomai: Compassion, Pity and Sympathy", "category": "Faith and Mental Health", "author": "Elaine Akoto", "old": "/splagchnizomai-compassion-pity-and-sympathy" },
+    { "title": "Breathe and Have Faith", "category": "Faith and Mental Health", "author": "Queenly Abigail Naa Oyoo Quartey", "old": "/breathe-and-have-faith" },
+    { "title": "Does poor mental health contribute to any form of addiction?", "category": "Addiction", "author": "Samuel Atingabili and Sandra Kissi", "old": "/does-poor-mental-health-contribute-to-any-form-of-addiction" },
+    { "title": "Life Is A Style (Part 1: Living the Parenting Style)", "category": "Children and Young People", "author": "Esther Blankson", "old": "/life-is-a-style-part-1-living-the-parenting-style" }
+  ]
+}

@@ -1,0 +1,11 @@
+---
+// Baobab tree mark. Draft drawing, to be replaced by a finished logo file.
+interface Props { size?: number; trunk?: string; canopy?: string }
+const { size = 44, trunk = '#1F3C37', canopy = '#E5B14B' } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" focusable="false" style="flex:none">
+  <ellipse cx="20" cy="11" rx="17" ry="6.5" fill={canopy} />
+  <path d="M14.5 37 C15.5 30 15.5 23 13 17.5 L27 17.5 C24.5 23 24.5 30 25.5 37 Z" fill={trunk} />
+  <path d="M15 18 L9.5 11.5 M20 18 L20 8 M25 18 L30.5 11.5" stroke={trunk} stroke-width="2.6" stroke-linecap="round" fill="none" />
+  <path d="M8 37.5 H32" stroke={trunk} stroke-width="2" stroke-linecap="round" />
+</svg>

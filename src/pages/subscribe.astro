@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base side="foundation" title="Devotional email" description="Confirm your sign-up for the daily devotional email.">
+  <section class="section">
+    <div class="wrap prose">
+      <h1 id="title">Devotional email</h1>
+      <p id="msg" class="lead" style="margin-top:12px">Sign up from any page to get the daily devotional by email.</p>
+      <p><a href="/foundation/">Back to the Foundation</a></p>
+    </div>
+  </section>
+  <script is:inline>
+    const M = {
+      check: ['Check your inbox', 'We sent you a link to confirm your email. If it is not there in a few minutes, check your junk folder.'],
+      confirmed: ['You are signed up', 'Your email is confirmed. The devotional will arrive in the morning.'],
+      invalid: ['That email did not look right', 'Please go back and try again.'],
+      'invalid-link': ['That link did not work', 'Please sign up again to get a fresh link.'],
+      expired: ['That link has expired', 'Links last 7 days. Please sign up again.'],
+      offline: ['Sign-up is not open yet', 'Please try again soon.'],
+      error: ['Something went wrong', 'Please try again, or email info@naakwaamah.com.'],
+    };
+    const m = M[new URLSearchParams(location.search).get('state')];
+    if (m) { document.getElementById('title').textContent = m[0]; document.getElementById('msg').textContent = m[1]; }
+  </script>
+</Base>

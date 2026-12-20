@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+// The PDF still lives on the old host. Copy it to public/downloads/ before the Hostinger account closes, then switch PDF.
+const PDF = 'https://assets.zyrosite.com/Aq26rzgl51SMRo5Q/out-of-the-silence-devotional-Y4L8zZng32ul7RXg.pdf';
+---
+<Base side="foundation" title="Out of the Silence Devotional" description="Out of the Silence, a five-day devotional by Dr Irene A. Boafo for Christians who have experienced sexual violence.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <p class="eyebrow">Five-day devotional</p>
+      <h1>Out of the Silence</h1>
+      <p class="lead" style="margin-top:12px">A five-day devotional for Christians who have experienced any form of sexual violence and are on a journey towards healing, or are about to start their healing journey.</p>
+      <a class="btn btn--gold" href={PDF}>Download the devotional (PDF)</a>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap prose">
+      <p>This devotional is not a quick-fix healing manual, nor is it written by a healing expert. Rather, it comes from a place of personal experience as a Christian woman and a survivor.</p>
+      <blockquote style="margin:32px 0;padding:20px 24px;background:var(--cream);border-radius:var(--radius);font-family:var(--serif);font-size:1.25rem;color:var(--green)">“And the light shineth in darkness; and the darkness comprehended it not.”<br><span style="font-family:var(--sans);font-size:0.95rem;color:var(--text-soft)">John 1:5 KJV</span></blockquote>
+      <p>The title, “Out of the Silence”, is an attempt to convey the freeing power that can be realised when we refuse to be silent about our stories of sexual abuse. Shame and fear only have power in the darkness, but the good news is that when light starts to shine, darkness gradually fades away.</p>
+      <p>Stepping out of the silence means no more self-condemnation. Stepping out of the silence means helping someone feel less alone. Stepping out of the silence means demanding justice. It is my hope for you that you do find the courage to step out of the silence.</p>
+      <p>You can also find our <a href="/directory/">directory of mental health services</a> in Ghana and the rest of Africa.</p>
+      <p>Shalom.<br>Dr Irene A. Boafo</p>
+      <h2>About the author</h2>
+      <p>Dr Irene Afriyie Boafo is a pharmacist by profession with a Doctor of Pharmacy degree. She also has a certificate in Psychological First Aid Training from Johns Hopkins University Online. In 2021, she authored her debut devotional, “Out of the Silence”, which led to the support group. Irene is also a survivor herself, and wishes for all survivors to find their voice and heal. Connect with Irene on X and Instagram at @inkedwithrenni.</p>
+    </div>
+  </section>
+</Base>

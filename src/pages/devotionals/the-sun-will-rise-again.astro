@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Signup from '../../components/Signup.astro';
+---
+<Base side="foundation" title="The Sun Will Rise Again" description="The Sun Will Rise Again, a daily devotional from the Naa Kwaamah Foundation, on the web and by email.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <p class="eyebrow">Daily devotional</p>
+      <h1>The Sun Will Rise Again</h1>
+      <p class="lead" style="margin-top:12px">[One or two sentences from the practice on what the devotional is and who it is for.]</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap split" style="align-items:center">
+      <div class="prose"><p>Daily entries appear here once the devotional text is ready. Sign up and the first one arrives by email the morning after it launches.</p></div>
+      <Signup source="sun-will-rise" label="Get The Sun Will Rise Again by email" />
+    </div>
+  </section>
+</Base>

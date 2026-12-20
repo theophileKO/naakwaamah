@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, MEMBERSHIPS } from '../data/site';
+---
+<Base title="About Dr Naa Kwaamah Vanderpuye" description="Dr Naa Kwaamah Vanderpuye is an HCPC registered Clinical Psychologist who delivers all services personally, online, for adults in Ghana and the UK.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <p class="eyebrow">About me</p>
+      <h1>{SITE.clinician}</h1>
+      <p class="lead" style="margin-top:12px">Clinical psychologist, HCPC registered. {SITE.qualifications}.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap split">
+      <div class="prose">
+        <p>I am a clinical psychologist registered with the Health and Care Professions Council (HCPC), and I deliver all services personally.</p>
+        <p>My experience includes a CAMHS neurodevelopmental service, NHS Talking Therapies, clinical health settings, acute inpatient psychiatric hospitals and forensic services.</p>
+        <p>Alongside private practice, I work part-time in a joint NHS and HMPPS service specialising in personality disorder presentations within forensic populations, including complex trauma and emotionally unstable personality disorder (EUPD). I also provide consultations to probation officers working with high-risk offenders with personality disorders.</p>
+        <p>My approach is playful, compassionate and curious, with your needs kept central throughout the process.</p>
+        <p>You'll work directly with me from first email to final session. No referrals on, no associate handover.</p>
+        <p>I practise under the name {SITE.practice}, and I am its only clinician. [One or two sentences on why she chose the baobab.]</p>
+        <p><a class="btn btn--gold" href="/contact/">Book a free 15-minute call</a></p>
+      </div>
+      <div>
+        <div role="img" aria-label="Portrait of Dr Naa Kwaamah Vanderpuye, to come" class="portrait" style="max-width:380px;margin-bottom:24px">[Portrait photo]</div>
+        <h2 style="font-size:1.5rem;margin-bottom:12px">Affiliations and memberships</h2>
+        <ul style="padding-left:1.1em">{MEMBERSHIPS.map((m) => <li>{m}</li>)}</ul>
+        <p class="small muted">HCPC registration number: {SITE.hcpcNumber}. You can check it on the <a href="https://www.hcpc-uk.org/check-the-register/">HCPC register</a>.</p>
+      </div>
+    </div>
+  </section>
+</Base>

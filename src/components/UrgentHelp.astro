@@ -1,0 +1,24 @@
+---
+import { SITE } from '../data/site';
+---
+<section id="urgent" class="section--tight" aria-labelledby="urgent-title">
+  <div class="wrap">
+    <div style="border:2px solid var(--green);border-radius:var(--radius);padding:32px;display:flex;flex-wrap:wrap;gap:32px">
+      <div style="flex:1 1 300px">
+        <h2 id="urgent-title" style="font-size:1.8rem;margin-bottom:8px">If you need urgent help</h2>
+        <p style="margin:0">This is not an emergency service. If you are at risk now, contact one of these services.</p>
+      </div>
+      <div style="flex:1 1 220px">
+        <strong>United Kingdom</strong><br>
+        Emergency: <a href="tel:999">999</a><br>
+        Samaritans, 24 hours: <a href="tel:116123">116 123</a><br>
+        Text SHOUT to 85258
+      </div>
+      <div style="flex:1 1 220px">
+        <strong>Ghana</strong><br>
+        {SITE.ghanaCrisisLine}<br>
+        <a href="/directory/">More services in Ghana and Africa</a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/blog.json';
+// Until each post is moved into this site, the cards open the post on the old site.
+const OLD = 'https://www.naakwaamah.com';
+---
+<Base side="foundation" title="Blog" description="Writing on faith and mental health from Dr Naa Kwaamah Vanderpuye and guest contributors.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <h1>Blog</h1>
+      <p class="lead" style="margin-top:12px">A space to share the wisdom of those who are committed to bridging the gap between faith and mental health awareness.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid">
+      {data.posts.map((p) => (
+        <a class="card" href={OLD + p.old} style="text-decoration:none;color:inherit">
+          <p class="eyebrow" style="font-size:0.72rem">{p.category}</p>
+          <h2 style="font-size:1.3rem;margin-bottom:8px">{p.title}</h2>
+          <p class="small muted" style="margin:0">{p.author}</p>
+        </a>
+      ))}
+    </div>
+    <div class="wrap"><p class="small muted" style="margin-top:32px">Want to contribute? <a href="/write-for-us/">Write for us</a>.</p></div>
+  </section>
+</Base>

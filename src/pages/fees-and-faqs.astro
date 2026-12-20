@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import { FEES, SITE } from '../data/site';
+
+const faqs = [
+  { q: 'How does online therapy work?', a: "Sessions take place by secure video call from wherever you are. You'll need a private space, a device with a camera, and a reliable internet connection. Everything else works as it would in a therapy room: the same approaches, the same confidentiality, and the same therapeutic relationship." },
+  { q: 'Is online therapy as effective as meeting in person?', a: 'For most people and most difficulties, yes. Research finds online therapy can be as effective as in-person therapy, especially CBT. It also removes barriers like travel and scheduling, making it easier to attend consistently.' },
+  { q: 'What happens in the first session?', a: "The first session is an assessment: a structured, gentle conversation to understand your current situation, background and goals. There's no pressure to share more than you feel able to, and it's also your opportunity to ask questions and get a feel for whether this is the right fit." },
+  { q: 'How many sessions will I need?', a: "It varies with what you bring and what you'd like to change. Some focused pieces of work take a handful of sessions; deeper or longer-standing difficulties take longer. Progress is reviewed together regularly, so therapy continues only while it's genuinely useful to you." },
+  { q: 'Is what I share confidential?', a: 'Yes. Everything you share is treated as confidential within the limits of professional ethics and the law. Those limits, and how your information is handled, are explained in the confidentiality statement and discussed at the start of therapy.' },
+  { q: 'How much does therapy cost?', a: 'The introductory call is free. Sessions cost £80 / GH₵800 for up to 60 minutes and are usually held weekly or fortnightly, Friday to Sunday. Evening appointments are available on request. Single Session Therapy costs £120 / GH₵1,200 for up to 90 minutes. If the standard fee would make therapy difficult to access, please get in touch to discuss whether a reduced rate is available.' },
+];
+const faqSchema = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+<Base title="Fees and FAQs" description="Online therapy costs £80 / GH₵800 for up to 60 minutes; the 15-minute intro call is free. Fees, cancellation policy and common questions." schema={faqSchema}>
+  <section class="section bg-sand">
+    <div class="wrap">
+      <h1>Fees and FAQs</h1>
+      <p class="lead" style="margin-top:12px">Every session is with {SITE.shortName}. A therapy session costs £80 or GH₵800 for up to 60 minutes, and the first 15-minute call is free. Reduced rates may be available on request.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="table-box">
+        <table>
+          <thead><tr><th scope="col">Service</th><th scope="col">Length</th><th scope="col">UK</th><th scope="col">Ghana</th><th scope="col">When</th></tr></thead>
+          <tbody>{FEES.map((f) => (<tr><td><strong>{f.service}</strong></td><td>{f.length}</td><td>{f.uk}</td><td>{f.gh}</td><td>{f.when}</td></tr>))}</tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:16px">All sessions are by secure video. You need a private space, a device with a camera, and a reliable internet connection. Invoices are issued by {SITE.clinician}, trading as {SITE.practice}.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 style="margin-bottom:16px">Cancellation policy</h2>
+      <div class="grid">
+        <div style="border-top:4px solid var(--gold);padding-top:12px"><h3>More than 7 days' notice</h3><p>Fully refundable</p></div>
+        <div style="border-top:4px solid var(--gold);padding-top:12px"><h3>Less than 7 days</h3><p>50% of the cost is payable</p></div>
+        <div style="border-top:4px solid var(--gold);padding-top:12px"><h3>Within 48 hours</h3><p>The full cost is payable</p></div>
+      </div>
+      <p class="muted">For courses and workshops: cancellations made 21 days or more before the start date are fully refundable; with less notice than that, a refund cannot be given. These are arranged for a specific group on agreed dates, so a late cancellation cannot be filled.</p>
+    </div>
+  </section>
+
+  <section class="section bg-cream">
+    <div class="wrap split">
+      <div style="flex:999 1 520px">
+        <h2 style="margin-bottom:16px">Common questions</h2>
+        {faqs.map((f, i) => (<details open={i === 0}><summary>{f.q}</summary><p>{f.a}</p></details>))}
+        <p class="small" style="margin-top:16px">Read the <a href="/confidentiality/">confidentiality statement</a>.</p>
+      </div>
+      <div style="flex:1 1 340px;align-self:flex-start" class="card">
+        <h2 style="font-size:1.5rem;margin-bottom:8px">Ready to talk?</h2>
+        <p class="small">Request a free 15-minute call. You'll get a reply within {SITE.replyTime} with times to choose from.</p>
+        <a class="btn btn--gold" href="/contact/">Book a free 15-minute call</a>
+      </div>
+    </div>
+  </section>
+</Base>

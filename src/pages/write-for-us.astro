@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base side="foundation" title="Write for us" description="Write an article for the Naa Kwaamah Foundation blog on faith and mental health. Up to 1,000 words; no credentials needed.">
+  <section class="section bg-sand"><div class="wrap"><h1>Write for us</h1></div></section>
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Why?</h2>
+      <p>Our goal is to make our website a useful resource for people of faith who are struggling with their mental health. As such, we welcome articles from people who can share their experiences and knowledge on any topic relating to mental health, including faith, wellbeing, relationships, the workplace, students, and children and young people's mental health.</p>
+      <p>Although your article could be research-based, you do not have to be a psychologist, counsellor or mental health professional to write an article for us.</p>
+      <h2>What makes a good article?</h2>
+      <p>An ideal article is informative and written in an engaging style. It should be an easy read of 1,000 words maximum.</p>
+      <p>The blog is for the general public, so we like articles written the way people talk: infused with personality, rather than too formal.</p>
+      <h2>What's in it for me?</h2>
+      <p>While we cannot offer payment at the moment, we will give additional exposure to you and your work. We currently reach readers in more than five countries, including the UK, and have an engaging social media presence. In addition to publishing your article on our website, we will promote your work on our social media for free.</p>
+      <h2>Where do I send my article?</h2>
+      <p>Whenever you are ready, please send your article to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+      <p>We aim to get back to you within five days, but sometimes it can take a week. We reserve the right to edit content that we publish, so there might be some changes to your submission, but we will always tell you about the changes before we publish.</p>
+      <p>We would also like to know who you are, so please include a short biography, including any business you want to promote (100 words maximum).</p>
+      <p>You can paste your article into the body of the email or send it as a Google or Word document. Don't worry about images, as we will choose them for you.</p>
+      <p>Thank you for considering writing for us. We hope to hear from you soon.</p>
+    </div>
+  </section>
+</Base>

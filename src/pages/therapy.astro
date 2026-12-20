@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { THERAPIES } from '../data/site';
+---
+<Base title="Therapy" description="Online psychotherapy and Single Session Therapy by secure video with Dr Naa Kwaamah Vanderpuye, Clinical Psychologist.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <p class="eyebrow">Therapy</p>
+      <h1>Services</h1>
+      <p class="lead" style="margin-top:12px">I offer a range of services to support clients with their wellbeing, from assessments and psychotherapy to group work and seminars. The core of what I do is psychotherapy.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <div class="card">
+        <h2 style="font-size:1.6rem;margin-bottom:10px">Online psychotherapy</h2>
+        <p>Confidential one-to-one sessions by secure video. Together we explore what is troubling you and build practical ways forward at your pace. Clients of every faith and none are welcome, and LGBTQ+ clients are welcomed as they are.</p>
+        <p class="small muted" style="margin:0">Up to 60 minutes. £80 / GH₵800.</p>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.6rem;margin-bottom:10px">Single Session Therapy</h2>
+        <p>A focused, one-off therapeutic session designed to help you gain clarity, identify patterns, and take meaningful steps forward, all within a single 90-minute conversation.</p>
+        <p class="small muted" style="margin:0">Up to 90 minutes. £120 / GH₵1,200.</p>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.6rem;margin-bottom:10px">Workplace wellbeing</h2>
+        <p>I provide high-quality psychotherapy and mental health support tailored to your workforce's needs. Whether you want to support a stressed team, address workplace challenges, or foster a culture of resilience and growth, I am here to help.</p>
+        <p class="small muted" style="margin:0"><a href="/contact/">Get in touch</a> to discuss what your organisation needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-cream">
+    <div class="wrap">
+      <h2 style="margin-bottom:8px">The therapies on offer</h2>
+      <p class="muted" style="max-width:680px;margin-bottom:32px">Approaches are selected and combined to suit what you bring. Each is matched to the evidence base for your concerns.</p>
+      <div class="grid">{THERAPIES.map((t) => (<div class="card"><h3>{t.name}</h3><p class="small" style="margin:0">{t.text}</p></div>))}</div>
+      <p style="margin-top:32px"><a class="btn btn--gold" href="/contact/">Book a free 15-minute call</a></p>
+    </div>
+  </section>
+</Base>

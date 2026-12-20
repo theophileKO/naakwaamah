@@ -1,0 +1,130 @@
+---
+import Base from '../layouts/Base.astro';
+import UrgentHelp from '../components/UrgentHelp.astro';
+import { SITE, AREAS, THERAPIES } from '../data/site';
+---
+<Base title="Naa Kwaamah | Online therapy with a Clinical Psychologist"
+      description="Confidential online therapy by video with Dr Naa Kwaamah Vanderpuye, HCPC registered Clinical Psychologist, for adults in Ghana and the UK. Book a free 15-minute call.">
+
+  <section class="bg-green section">
+    <div class="wrap split" style="align-items:center;gap:56px">
+      <div style="flex:999 1 520px;display:flex;flex-direction:column;gap:20px">
+        <p class="eyebrow" style="margin:0">Online psychological therapy</p>
+        <h1>Online therapy with a Clinical Psychologist</h1>
+        <p class="lead" style="margin:0">You don't need to know what to call what you are going through. Start with a free 15-minute video call, and you work with me directly from the first email to the final session.</p>
+        <div class="btn-row" style="margin-top:8px">
+          <a class="btn btn--gold" href="/contact/">Book a free 15-minute call</a>
+          <a class="btn btn--outline" href="/fees-and-faqs/">See fees</a>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:28px;margin-top:12px;font-size:0.92rem;color:var(--sand)">
+          <span><strong style="color:var(--gold)">£80 / GH₵800</strong> per 60-minute session</span>
+          <span><strong style="color:var(--gold)">Friday to Sunday</strong>, evenings on request</span>
+          <span><strong style="color:var(--gold)">No handover</strong> to associates</span>
+        </div>
+      </div>
+      <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:12px">
+        <div role="img" aria-label="Portrait of Dr Naa Kwaamah Vanderpuye, to come" class="portrait">[Portrait photo]</div>
+        <div style="background:#FFFFFF;border-radius:var(--radius);padding:16px 20px;color:var(--text)">
+          <div style="font-family:var(--serif);font-weight:650;font-size:1.15rem;color:var(--green)">{SITE.clinician}</div>
+          <div class="small muted">Clinical Psychologist. HCPC registered, {SITE.hcpcNumber}. BABCP accredited.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div style="flex:1 1 300px">
+        <h2 style="margin-bottom:16px">What people come to talk about</h2>
+        <p class="muted">Most people start by describing how things feel. Clients of any faith or none are welcome, and LGBTQ+ clients are welcome as they are.</p>
+      </div>
+      <div style="flex:2 1 560px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+        {AREAS.map((a) => (
+          <div><h3 style="font-family:var(--sans);font-size:1.05rem;color:var(--terracotta-dark);margin-bottom:6px">{a.group}</h3><p class="small" style="margin:0">{a.items}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 style="margin-bottom:8px">Approaches I use</h2>
+      <p class="muted" style="max-width:680px;margin-bottom:32px">Approaches are selected and combined to suit what you bring. None of them is a house style; each is matched to the evidence for your concerns. We agree the approach together after the first session.</p>
+      <div class="grid">
+        {THERAPIES.map((t) => (<div class="card"><h3>{t.name}</h3><p class="small" style="margin:0">{t.text}</p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-cream">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2 style="margin-bottom:16px">{SITE.clinician}</h2>
+        <p>I am a clinical psychologist registered with the Health and Care Professions Council, and I deliver all services personally. My NHS work has covered a CAMHS neurodevelopmental service, NHS Talking Therapies, clinical health settings, acute inpatient psychiatric hospitals and forensic services.</p>
+        <p>My approach is playful, compassionate and curious, with your needs kept central throughout. You work with me from first email to final session. No referrals on, no associate handover.</p>
+        <p>I practise under the name {SITE.practice}, and I am its only clinician. [One or two sentences on why she chose the baobab.]</p>
+        <a href="/about/">More about me</a>
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">Registration and memberships</h3>
+        <ul style="padding-left:1.1em;margin:0 0 12px">
+          <li>HCPC registered clinical psychologist</li>
+          <li>BABCP accredited</li>
+          <li>ACAT member (Cognitive Analytic Therapy)</li>
+          <li>BACIP member (British Association of Christians in Psychology)</li>
+          <li>AFT accredited, Foundation Certificate in Systemic Family Therapy</li>
+        </ul>
+        <p class="small muted">{SITE.qualifications}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-green">
+    <div class="wrap">
+      <h2 style="margin-bottom:40px">How it starts</h2>
+      <ol style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px">
+        <li><div style="font-family:var(--serif);font-size:2.6rem;color:var(--gold);line-height:1">1</div><h3 style="margin:12px 0 8px">Free 15-minute call</h3><p style="color:var(--sand);margin:0">A short video conversation about what you're looking for and whether working together feels like the right fit. No cost and no obligation.</p></li>
+        <li><div style="font-family:var(--serif);font-size:2.6rem;color:var(--gold);line-height:1">2</div><h3 style="margin:12px 0 8px">Assessment session</h3><p style="color:var(--sand);margin:0">A structured, gentle conversation about your situation, background and goals. There's no pressure to share more than you feel able to.</p></li>
+        <li><div style="font-family:var(--serif);font-size:2.6rem;color:var(--gold);line-height:1">3</div><h3 style="margin:12px 0 8px">Regular sessions</h3><p style="color:var(--sand);margin:0">Typically weekly or fortnightly by secure video. At the end we review your progress together, and a follow-up session after three months is optional.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px">
+      <div style="flex:1 1 280px">
+        <h2 style="margin-bottom:12px">Fees</h2>
+        <p class="muted">Reduced rates may be available on request. Sessions cancelled more than 7 days ahead are fully refunded.</p>
+        <a href="/fees-and-faqs/">Full fees, FAQs and cancellation policy</a>
+      </div>
+      {[
+        ['Intro call', 'Free', '', '15 minutes by video, no obligation'],
+        ['Therapy session', '£80', 'GH₵800', 'Up to 60 minutes'],
+        ['Single Session Therapy', '£120', 'GH₵1,200', 'One focused 90-minute session'],
+      ].map(([label, uk, gh, note]) => (
+        <div style="flex:1 1 190px;background:var(--sand);border-radius:var(--radius);padding:28px">
+          <div class="small muted">{label}</div>
+          <div style="font-family:var(--serif);font-weight:650;font-size:2.4rem;color:var(--green);line-height:1.1">{uk}</div>
+          {gh && <div style="font-family:var(--serif);font-size:1.3rem;color:var(--text-soft)">{gh}</div>}
+          <p class="small" style="margin:8px 0 0">{note}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section bg-cream">
+    <div class="wrap">
+      <p class="eyebrow">From the Naa Kwaamah Foundation</p>
+      <h2 style="margin-bottom:32px">Free resources and community</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+        <a class="card" href="/devotionals/the-sun-will-rise-again/" style="text-decoration:none;color:inherit;border:0"><h3>The Sun Will Rise Again</h3><p class="small" style="margin:0">A daily devotional on the web and by email.</p></a>
+        <a class="card" href="/devotionals/out-of-the-silence/" style="text-decoration:none;color:inherit;border:0"><h3>Out of the Silence</h3><p class="small" style="margin:0">A five-day devotional for Christian survivors of sexual violence.</p></a>
+        <a class="card" href="/directory/" style="text-decoration:none;color:inherit;border:0"><h3>Mental health directory</h3><p class="small" style="margin:0">Services in Ghana, across Africa and in the UK, searchable.</p></a>
+        <a class="card" href="/blog/" style="text-decoration:none;color:inherit;border:0"><h3>Blog</h3><p class="small" style="margin:0">Writing on faith and mental health.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <UrgentHelp />
+</Base>

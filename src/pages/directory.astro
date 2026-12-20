@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/directory.json';
+const regions = ['Ghana', 'Rest of Africa', 'United Kingdom'];
+const tel = (p: string) => (/^[+\d][\d\s]+$/.test(p) ? 'tel:' + p.replace(/\s/g, '') : null);
+---
+<Base side="foundation" title="Mental health services in Ghana, Africa and the UK" description="A searchable directory of mental health services and helplines in Ghana, Nigeria, Kenya, South Africa and the UK.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <h1>Mental health services in Ghana, Africa and the UK</h1>
+      <p class="lead" style="margin-top:12px">This directory helps individuals and professionals find services and resources that promote and support mental health and wellbeing. These are independent services, and we are not responsible for their content. They are general information, not a substitute for individual advice.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:24px">
+        <div style="flex:1 1 320px"><label for="q">Search by name or place</label><input id="q" type="search" placeholder="For example, Kumasi or Kenya" /></div>
+        <div role="group" aria-label="Region" style="display:flex;flex-wrap:wrap;gap:8px" id="regions">
+          <button type="button" class="btn btn--outline" aria-pressed="true" data-region="">All</button>
+          {regions.map((r) => <button type="button" class="btn btn--outline" aria-pressed="false" data-region={r}>{r}</button>)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="small muted" id="count" aria-live="polite">Showing {data.entries.length} services</p>
+      {regions.map((r) => (
+        <div data-group={r}>
+          <h2 style="font-size:1.6rem;margin:32px 0 16px">{r}</h2>
+          <div class="grid">
+            {data.entries.filter((e) => e.region === r).map((e) => (
+              <div class="card" data-entry data-region={e.region} data-text={`${e.name} ${e.region}`.toLowerCase()}>
+                <h3 style="font-size:1.1rem">{e.name}</h3>
+                <p style="margin:6px 0 0">{e.phones.map((p, i) => (<>{i > 0 && ' / '}{tel(p) ? <a href={tel(p)!} style="font-weight:700">{p}</a> : <strong>{p}</strong>}</>))}</p>
+                {e.note && <p class="small muted" style="margin:6px 0 0">{e.note}</p>}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+      <p class="small muted" style="margin-top:32px">Spotted a number that no longer works? <a href="mailto:info@naakwaamah.com">Tell us</a>.</p>
+    </div>
+  </section>
+
+  <script is:inline>
+    const q = document.getElementById('q');
+    const btns = [...document.querySelectorAll('#regions button')];
+    const cards = [...document.querySelectorAll('[data-entry]')];
+    let region = '';
+    function apply() {
+      const t = q.value.trim().toLowerCase();
+      let n = 0;
+      cards.forEach((c) => { const show = (!region || c.dataset.region === region) && (!t || c.dataset.text.includes(t)); c.hidden = !show; if (show) n++; });
+      document.querySelectorAll('[data-group]').forEach((g) => { g.hidden = !g.querySelector('[data-entry]:not([hidden])'); });
+      document.getElementById('count').textContent = `Showing ${n} of ${cards.length} services`;
+    }
+    q.addEventListener('input', apply);
+    btns.forEach((b) => b.addEventListener('click', () => { region = b.dataset.region; btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); apply(); }));
+  </script>
+  <style is:global>#regions [aria-pressed="true"] { background: var(--green); color: #FFFFFF; }</style>
+</Base>

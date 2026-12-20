@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Signup from '../components/Signup.astro';
+---
+<Base side="foundation" title="Foundation" description="Free faith and mental health resources: daily devotionals, a mental health directory for Ghana and Africa, and a blog.">
+  <section class="section bg-sand">
+    <div class="wrap">
+      <p class="eyebrow">The Naa Kwaamah Foundation</p>
+      <h1>Free resources on faith and mental health</h1>
+      <p class="lead" style="margin-top:12px">Our goal is to be a useful resource for people of faith who are struggling with their mental health, and for anyone looking for support in Ghana, across Africa and in the UK.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid">
+      <a class="card" href="/devotionals/the-sun-will-rise-again/" style="text-decoration:none;color:inherit"><h2 style="font-size:1.4rem;margin-bottom:6px">The Sun Will Rise Again</h2><p class="small" style="margin:0">A daily devotional on the web and by email.</p></a>
+      <a class="card" href="/devotionals/out-of-the-silence/" style="text-decoration:none;color:inherit"><h2 style="font-size:1.4rem;margin-bottom:6px">Out of the Silence</h2><p class="small" style="margin:0">A five-day devotional for Christian survivors of sexual violence, by Dr Irene A. Boafo.</p></a>
+      <a class="card" href="/directory/" style="text-decoration:none;color:inherit"><h2 style="font-size:1.4rem;margin-bottom:6px">Mental health directory</h2><p class="small" style="margin:0">Helplines and services in Ghana, Nigeria, Kenya, South Africa and the UK.</p></a>
+      <a class="card" href="/blog/" style="text-decoration:none;color:inherit"><h2 style="font-size:1.4rem;margin-bottom:6px">Blog</h2><p class="small" style="margin:0">A space to share the wisdom of those bridging the gap between faith and mental health awareness.</p></a>
+      <a class="card" href="/write-for-us/" style="text-decoration:none;color:inherit"><h2 style="font-size:1.4rem;margin-bottom:6px">Write for us</h2><p class="small" style="margin:0">Share your experience or knowledge in an article of up to 1,000 words.</p></a>
+    </div>
+  </section>
+  <section class="section bg-cream">
+    <div class="wrap split" style="align-items:center">
+      <div><h2 style="margin-bottom:8px">Not ready to talk?</h2><p class="muted" style="margin:0">Start with the daily devotional. When you want to talk to someone, <a href="/contact/">book a free 15-minute call with Dr Vanderpuye</a>.</p></div>
+      <Signup source="foundation" />
+    </div>
+  </section>
+</Base>
